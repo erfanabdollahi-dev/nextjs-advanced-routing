@@ -4,7 +4,7 @@ import Image from 'next/image';
 
 export default function HeroSection() {
   return (
-    <section className="min-h-[600px] flex items-center bg-white">
+    <section className="min-h-[calc(100vh-64px)] flex items-center bg-white">
       <div className="container mx-auto px-4">
         <div className="flex flex-col md:flex-row items-center gap-12">
           {/* Left Side - Text Content */}
@@ -57,10 +57,10 @@ export default function HeroSection() {
           </div>
 
           {/* Right Side - Image */}
-          <div className="flex-1 relative">
-            <div className="relative w-full h-[400px] md:h-[500px] rounded-2xl overflow-hidden shadow-2xl">
+          <div className="flex-1 relative w-full">
+            <div className="relative w-full h-[400px]  md:h-[500px] rounded-2xl overflow-hidden shadow-2xl">
               <Image
-                src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?w=800&h=600&fit=crop"
+                src={"/hero.jpg"}
                 alt="Shopping"
                 fill
                 className="object-cover"
