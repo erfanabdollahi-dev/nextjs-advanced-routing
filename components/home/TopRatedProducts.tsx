@@ -45,7 +45,7 @@ const TopRatedProducts = async () => {
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 w-full h-full mx-auto max-w-7xl gap-6 ">
                 {products?.map((product) => (
-                    <ProductItem product={product} />
+                    <ProductItem product={product} key={product.id} />
                 ))}
             </div>
         </section>
