@@ -7,7 +7,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: 'https',
-        hostname: 'images.unsplash.com',
+        hostname: 'dkstatics-public.digikala.com',
         port: '',
         pathname: '/**', // Allows all paths from this hostname
       },
