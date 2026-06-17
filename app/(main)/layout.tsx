@@ -21,8 +21,10 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
+  modal
 }: Readonly<{
   children: React.ReactNode;
+  modal : React.ReactNode
 }>) {
   return (
     <html
@@ -33,9 +35,10 @@ export default function RootLayout({
 
       <body className="min-h-screen flex flex-col">
         <Navbar />
-        <main className="flex-1">
+        <main className="flex-1 relative">
 
           {children}
+    
         </main>
         <Footer/>
 
